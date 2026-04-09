@@ -30,13 +30,24 @@
             android:orientation="horizontal"
             android:layout_marginBottom="24dp">
 
-            <Button
+            <!-- CORRECCIÓN: Se añade contentDescription para accesibilidad -->
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnPista"
+                style="@style/Widget.MaterialComponents.Button.Icon"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:text="?"
+                android:padding="0dp"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                app:iconSize="24dp"
+                app:icon="@android:drawable/ic_menu_help"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp"
                 android:backgroundTint="#CCCCCC"
-                android:textColor="@android:color/black" />
+                app:iconTint="@android:color/black"
+                android:contentDescription="Usar pista" />
 
             <TextView
                 android:id="@+id/textDificultadJuego"
@@ -82,7 +93,6 @@
             android:textAlignment="center" />
 
         <!-- 4. BOTONES DE OPCIONES CON ANCHO REDUCIDO Y CENTRADOS -->
-        <!-- Contenedor para centrar los bloques -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
